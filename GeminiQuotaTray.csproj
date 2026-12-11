@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <AssemblyName>GeminiQuotaTray</AssemblyName>
+    <RootNamespace>GeminiQuotaTray</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>Antigravity</Authors>
+    <Product>Gemini Quota Tray</Product>
+    <Description>Windows system tray monitor for Gemini 5-hour and weekly quotas.</Description>
+  </PropertyGroup>
+
+</Project>
